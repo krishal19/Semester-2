@@ -1,0 +1,12 @@
+KN01
+Krishal
+100000
+SB02
+Sunita
+150000
+S01
+Suraj
+45000
+R01
+Ravi
+45000
